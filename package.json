@@ -1,0 +1,21 @@
+{
+  "name": "offshift",
+  "version": "1.0.0",
+  "description": "Holiday booking for Students' Union staff, from request to payroll",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "Amarachi Ashley Okeke",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
